@@ -1,3 +1,4 @@
+### Jasper Reports - https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=searchFlow
 ## **Type of Reports**
 1. Household Related Reports
 2. Individual Related Reports
@@ -11,5 +12,10 @@
 
 ## **Description of Reports**
 
-### Household Reports - https://docs.google.com/spreadsheets/d/1yeUky6eZKLEBl89gj0UabxAMMsnpGUBHUNxolxDLYnE/edit#gid=1725226428
-- These are aggregate reports and with each report 
+### Household Reports - 
+https://docs.google.com/spreadsheets/d/1yeUky6eZKLEBl89gj0UabxAMMsnpGUBHUNxolxDLYnE/edit#gid=1725226428
+- These are aggregate reports and with each report, we have a line list report that is a table with more information about household. and from that table, there is a link to web app to see all the information filled about that household.
+
+### Individual Reports - 
+https://docs.google.com/spreadsheets/d/1yeUky6eZKLEBl89gj0UabxAMMsnpGUBHUNxolxDLYnE/edit#gid=214833381
+- These are aggregate reports and with each report, we have a line list report that is a table with more information about household. and from that table, there is a link to the web app to see all the information filled about that household.
